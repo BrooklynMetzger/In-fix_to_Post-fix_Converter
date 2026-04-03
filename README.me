@@ -1,0 +1,37 @@
+# Infix to Postfix Converter & Evaluator
+
+A C++ command-line application that converts mathematical infix expressions (( A + B ) * C) into postfix notation and evaluates the result if only numerical values are given. 
+
+This project was built for a class and features a custom-built, template-based `Stack` data structure adapted from the C++ Standard Template Library.
+
+## ✨ Features
+* **Custom Template Stack:** Includes a fully implemented `Stack<T>` class with standard operations (`push`, `pop`, `top`, `clear`), overloaded operators (`==`, `<=`, `!=`, `<<`), and move semantics.
+* **Expression Conversion:** Coverts infix expressions into postfix notation.
+* **Expression Evaluation:** Calculates the mathematical result of the postfix string if given input only has numerical operands.
+* **Error Handling:** Detects and reports mismatched parentheses, missing operators, and invalid operands.
+
+## 📁 Project Structure
+* `in2post.cpp` - Main driver program containing the conversion algorithm and user input loop.
+* `stack.h` - The header file defining the `Stack` template class interface.
+* `stack.hpp` - The implementation file for the `Stack` template methods.
+* `makefile` - The build configuration file for compiling the project.
+
+## 🚀 Getting Started
+
+### Prerequisites
+Standard C++ compiler (like `g++`) and `make` installed.
+
+### Compilation
+To compile the project, navigate to the project directory in your terminal and run the provided makefile:
+```bash
+make
+
+### Usage
+Run the executable from your terminal:
+The program will continuously prompt you for an infix expression.
+Enter infix expression ("exit" to quit): ( A + B ) * C * ( D / E )
+
+Postfix expression: A B + C * D E / *
+Postfix evaluation: A B + C * D E / *  = A B + C * D E / *
+exit
+makeclean
